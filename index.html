@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#9999FF" />
+  <meta name="description" content="王楷綺的可愛個人介紹頁" />
+  <title>王楷綺｜我的小天地 ♡</title>
+  <style>
+    :root {
+      --lavender: #9999FF;
+      --deep: #6868d8;
+      --ink: #454568;
+      --paper: #fbfaff;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+      color: var(--ink);
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background:
+        radial-gradient(circle at 12% 18%, #ffffff 0 7px, transparent 8px),
+        radial-gradient(circle at 88% 78%, #ffffff 0 5px, transparent 6px),
+        linear-gradient(135deg, #eeeeff, #dadaff 55%, #f8f5ff);
+      background-size: 52px 52px, 44px 44px, auto;
+    }
+    .card {
+      width: min(100%, 560px);
+      position: relative;
+      overflow: hidden;
+      padding: 48px 34px 38px;
+      text-align: center;
+      background: rgba(255,255,255,.92);
+      border: 3px solid white;
+      border-radius: 32px;
+      box-shadow: 0 18px 55px rgba(104,104,216,.2);
+    }
+    .card::before, .card::after {
+      content: "✦";
+      position: absolute;
+      color: #c1bfff;
+      font-size: 28px;
+    }
+    .card::before { top: 18px; left: 24px; }
+    .card::after { right: 24px; bottom: 18px; }
+    .eyebrow {
+      display: inline-block;
+      padding: 7px 15px;
+      border-radius: 999px;
+      color: var(--deep);
+      background: #eeeeff;
+      font-size: .85rem;
+      letter-spacing: .08em;
+    }
+    h1 {
+      margin: 18px 0 8px;
+      color: var(--deep);
+      font-size: clamp(2.2rem, 8vw, 3.2rem);
+      letter-spacing: .08em;
+    }
+    .subtitle { margin: 0 0 30px; color: #8989a9; }
+    .avatar {
+      width: 112px;
+      height: 112px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 20px;
+      border: 5px solid white;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #bdbdff, var(--lavender));
+      box-shadow: 0 7px 20px #9999ff55;
+      font-size: 52px;
+    }
+    .details {
+      display: grid;
+      gap: 14px;
+      margin: 28px 0;
+      text-align: left;
+    }
+    .detail {
+      padding: 18px 20px;
+      border: 1px solid #e7e6ff;
+      border-radius: 20px;
+      background: #faf9ff;
+    }
+    .detail h2 {
+      margin: 0 0 8px;
+      color: var(--deep);
+      font-size: 1rem;
+    }
+    .detail p { margin: 0; line-height: 1.8; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      color: #6666c9;
+      background: #ededff;
+      font-size: .92rem;
+    }
+    .instagram {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 4px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      color: white;
+      background: var(--lavender);
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 7px 16px #9999ff55;
+      transition: transform .2s, background .2s;
+    }
+    .instagram:hover { transform: translateY(-3px); background: var(--deep); }
+    footer { margin-top: 26px; color: #aaaac5; font-size: .82rem; }
+    @media (max-width: 420px) {
+      .card { padding: 42px 22px 32px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="eyebrow">WELCOME TO MY PAGE ♡</span>
+    <div class="avatar" aria-hidden="true">🐰</div>
+    <h1>王楷綺</h1>
+    <p class="subtitle">哈囉！歡迎來到我的小天地 ✨</p>
+
+    <section class="details" aria-label="個人介紹">
+      <div class="detail">
+        <h2>♡ 我的興趣</h2>
+        <div class="tags">
+          <span class="tag">🎤 唱歌</span>
+          <span class="tag">🧁 烘焙</span>
+        </div>
+      </div>
+      <div class="detail">
+        <h2>♡ 我的專長</h2>
+        <p>🍳 炸廚房（廚房裡的奇妙冒險！）</p>
+      </div>
+      <div class="detail">
+        <h2>♡ 找我玩</h2>
+        <p>歡迎來 Instagram 找我聊天～</p>
+      </div>
+    </section>
+
+    <a class="instagram" href="https://www.instagram.com/Angela._0607/" target="_blank" rel="noopener noreferrer">
+      <span aria-hidden="true">📷</span> @Angela._0607
+    </a>
+    <footer>Made with ♡ and a little bit of lavender</footer>
+  </main>
+</body>
+</html>
