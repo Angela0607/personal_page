@@ -67,14 +67,13 @@
     .avatar {
       width: 112px;
       height: 112px;
-      display: grid;
-      place-items: center;
+      display: block;
+      object-fit: cover;
       margin: 0 auto 20px;
       border: 5px solid white;
       border-radius: 50%;
       background: linear-gradient(145deg, #bdbdff, var(--lavender));
       box-shadow: 0 7px 20px #9999ff55;
-      font-size: 52px;
     }
     .details {
       display: grid;
@@ -127,7 +126,7 @@
 <body>
   <main class="card">
     <span class="eyebrow">WELCOME TO MY PAGE ♡</span>
-    <div class="avatar" aria-hidden="true">🐰</div>
+    <img class="avatar" src="profile.jpg" alt="王楷綺的個人照片" />
     <h1>王楷綺</h1>
     <p class="subtitle">哈囉！歡迎來到我的小天地 ✨</p>
 
