@@ -72,6 +72,17 @@
       75% { transform: scale3d(.95, 1.05, 1); }
       100% { transform: scale3d(1, 1, 1); }
     }
+    .icon {
+      width: 1em;
+      height: 1em;
+      display: inline-block;
+      vertical-align: -0.16em;
+      stroke-width: 2.2;
+    }
+    .icon-light { color: white; }
+    .tag .icon { margin-right: 4px; }
+    .instagram .icon { width: 1.15em; height: 1.15em; }
+    .case-label .icon { width: .95em; height: .95em; }
     .case-label {
       display: inline-flex;
       align-items: center;
@@ -192,46 +203,48 @@
 </head>
 <body>
   <main class="card">
-    <div class="topbar">🔎 DETECTIVE FILE · PERSONAL PROFILE</div>
+    <div class="topbar"><i data-lucide="search" class="icon icon-light" aria-hidden="true"></i> DETECTIVE FILE · PERSONAL PROFILE</div>
     <div class="motto">有志者事竟成</div>
-    <span class="case-label">CASE FILE No. 0607　✦　CLASSIFIED</span>
+    <span class="case-label">CASE FILE No. 0607　<i data-lucide="sparkles" class="icon" aria-hidden="true"></i>　CLASSIFIED</span>
     <div class="avatar-wrap">
       <img class="avatar" src="https://raw.githubusercontent.com/Angela0607/personal_page/main/profile.jpg" alt="王楷綺的個人照片" />
     </div>
     <h1>王楷綺</h1>
-    <p class="subtitle">真相只有一個！<strong>我的故事也等你來解謎 ♡</strong></p>
+    <p class="subtitle">真相只有一個！<strong>我的故事也等你來解謎 <i data-lucide="heart" class="icon" aria-hidden="true"></i></strong></p>
 
     <div class="divider">PERSONAL CLUES</div>
     <section class="details" aria-label="個人介紹">
       <div class="detail">
-        <h2>🎯 線索 01｜我的興趣</h2>
+        <h2><i data-lucide="target" class="icon" aria-hidden="true"></i> 線索 01｜我的興趣</h2>
         <div class="tags">
-          <span class="tag">🎤 唱歌</span>
-          <span class="tag">🧁 烘焙</span>
+          <span class="tag"><i data-lucide="mic-vocal" class="icon" aria-hidden="true"></i> 唱歌</span>
+          <span class="tag"><i data-lucide="cake-slice" class="icon" aria-hidden="true"></i> 烘焙</span>
         </div>
       </div>
       <div class="detail">
-        <h2>🕵️ 線索 02｜我的專長</h2>
-        <p>🍳 炸廚房（每次下廚都是一場新案件！）</p>
+        <h2><i data-lucide="user-search" class="icon" aria-hidden="true"></i> 線索 02｜我的專長</h2>
+        <p><i data-lucide="cooking-pot" class="icon" aria-hidden="true"></i> 炸廚房（每次下廚都是一場新案件！）</p>
       </div>
       <div class="detail">
-        <h2>📜 線索 04｜證照</h2>
+        <h2><i data-lucide="award" class="icon" aria-hidden="true"></i> 線索 04｜證照</h2>
         <div class="tags">
-          <span class="tag">💻 網路架設丙級</span>
+          <span class="tag"><i data-lucide="monitor" class="icon" aria-hidden="true"></i> 網路架設丙級</span>
         </div>
       </div>
       <div class="detail">
-        <h2>📡 線索 03｜聯絡方式</h2>
+        <h2><i data-lucide="radio-tower" class="icon" aria-hidden="true"></i> 線索 03｜聯絡方式</h2>
         <p>歡迎來 Instagram 找我聊天～</p>
       </div>
     </section>
 
 
     <a class="instagram" href="https://www.instagram.com/Angela._0607/" target="_blank" rel="noopener noreferrer">
-      📷　@Angela._0607
+      <i data-lucide="instagram" class="icon" aria-hidden="true"></i>　@Angela._0607
     </a>
     <div><span class="stamp">CASE CLOSED? NOT YET!</span></div>
-    <footer>THE TRUTH IS ALWAYS IN THE DETAILS ♡</footer>
+    <footer>THE TRUTH IS ALWAYS IN THE DETAILS <i data-lucide="heart" class="icon" aria-hidden="true"></i></footer>
   </main>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons();</script>
 </body>
 </html>
